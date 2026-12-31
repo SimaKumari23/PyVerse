@@ -5,7 +5,7 @@ import smtplib
 server=smtplib.SMTP("smtp.gmail.com",587)
 server.starttls()
 server.login("sk3538970@gmail.com","ccaxauouqcrinfzo")
-conn = pymongo.MongoClient("mongodb+srv://sk3538970_db_user:<db_password>@pyversedb.bxahnpm.mongodb.net/?appName=PyverseDB")
+conn = pymongo.MongoClient("mongodb+srv://sk3538970_db_user:<db_password>H6NqQLh6IaNIlyAa.bxahnpm.mongodb.net/?appName=PyverseDB")
 mydb=conn["ojt"]#database of mongodb
 my=mydb["user_info"]#it is collection(table)
 st.markdown("""
