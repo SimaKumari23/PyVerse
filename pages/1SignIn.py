@@ -1,7 +1,7 @@
 import streamlit as st
 from streamlit_extras.stylable_container import stylable_container
 import pymongo
-conn = pymongo.MongoClient("mongodb+srv://sk3538970_db_user:<db_password>@pyversedb.bxahnpm.mongodb.net/")
+conn = pymongo.MongoClient("mongodb+srv://sk3538970_db_user:<db_password>@pyversedb.bxahnpm.mongodb.net/?appName=PyverseDB")
 mydb=conn["ojt"]
 my=mydb["user_info"]
 st.markdown("""
